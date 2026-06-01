@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Professional Weather App</title>
+
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+
+        <!-- Dark Mode -->
+        <button id="darkBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city..."
+            >
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-search"></i>
+            </button>
+
+        </div>
+
+        <!-- Voice Search -->
+        <button id="voiceBtn">
+            <i class="fa-solid fa-microphone"></i>
+        </button>
+
+        <!-- GPS -->
+        <button id="gpsBtn">
+            <i class="fa-solid fa-location-dot"></i>
+        </button>
+
+    </header>
+
+    <!-- Loading -->
+    <div id="loading" class="loading hidden">
+        Loading...
+    </div>
+
+    <!-- Weather Card -->
+    <section class="weather-card">
+
+        <h2 id="cityName">
+            Yangon
+        </h2>
+
+        <img
+            id="weatherIcon"
+            src=""
+            alt="weather icon"
+        >
+
+        <h1 id="temperature">
+            --°C
+        </h1>
+
+        <p id="description">
+            Loading...
+        </p>
+
+        <!-- Extra Info -->
+        <div class="weather-details">
+
+            <div class="info-box">
+                <span>Humidity</span>
+                <h3 id="humidity">
+                    --%
+                </h3>
+            </div>
+
+            <div class="info-box">
+                <span>Wind</span>
+                <h3 id="wind">
+                    -- km/h
+                </h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AQI -->
+    <section class="aqi-card">
+
+        <h3>
+            Air Quality Index
+        </h3>
+
+        <p id="aqi">
+            Loading...
+        </p>
+
+    </section>
+
+    <!-- Favorite Cities -->
+    <section class="favorite-section">
+
+        <div class="favorite-top">
+
+            <h3>
+                Favorite Cities
+            </h3>
+
+            <button id="saveBtn">
+                ❤️ Save
+            </button>
+
+        </div>
+
+        <div id="favorites">
+        </div>
+
+    </section>
+
+    <!-- Hourly Forecast -->
+    <section>
+
+        <h3 class="section-title">
+            24 Hours Forecast
+        </h3>
+
+        <div
+            class="forecast-container"
+            id="hourlyForecast"
+        ></div>
+
+    </section>
+
+    <!-- 5 Days Forecast -->
+    <section>
+
+        <h3 class="section-title">
+            5 Days Forecast
+        </h3>
+
+        <div
+            class="forecast-container"
+            id="dailyForecast"
+        ></div>
+
+    </section>
+
+    <!-- Weather Map -->
+    <section class="map-section">
+
+        <h3 class="section-title">
+            Weather Map
+        </h3>
+
+        <section class="map-section">
+
+            <h3 class="section-title">
+                Weather Map
+            </h3>
+
+            <div id="map"></div>
+
+        </section>
+
+    </section>
+
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+<script
+src="https://unpkg.com/leaflet/dist/leaflet.js">
+</script>
+
+</body>
+</html>

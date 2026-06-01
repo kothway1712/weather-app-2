@@ -1,0 +1,263 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    background:linear-gradient(
+    135deg,
+    #4facfe,
+    #00f2fe
+    );
+    padding:20px;
+    transition:.4s;
+}
+
+/* Weather Background */
+body.clear{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.2),
+    rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+    background-size:cover;
+}
+
+body.clouds{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.3),
+    rgba(0,0,0,.3)),
+    url("https://images.unsplash.com/photo-1534088568595-a066f410bcda");
+    background-size:cover;
+}
+
+body.rain{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.4),
+    rgba(0,0,0,.4)),
+    url("https://images.unsplash.com/photo-1515694346937-94d85e41e6f0");
+    background-size:cover;
+}
+
+body.snow{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.3),
+    rgba(0,0,0,.3)),
+    url("https://images.unsplash.com/photo-1483664852095-d6cc6870702d");
+    background-size:cover;
+}
+
+/* Dark Mode */
+body.dark{
+    background:#121212;
+    color:white;
+}
+
+#map{
+    height:300px;
+    width:100%;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.container{
+    width:100%;
+    max-width:800px;
+}
+
+/* Header */
+header{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.search-box{
+    flex:1;
+    display:flex;
+}
+
+.search-box input{
+    flex:1;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:14px 0 0 14px;
+    font-size:16px;
+}
+
+.search-box button{
+    border-radius:0 14px 14px 0;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    padding:14px;
+    border-radius:14px;
+    background:white;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Loading */
+.loading{
+    text-align:center;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Weather Card */
+.weather-card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 8px 32px rgba(0,0,0,.2);
+}
+
+.weather-card img{
+    width:120px;
+}
+
+.weather-card h1{
+    font-size:70px;
+    font-weight:300;
+}
+
+.weather-card p{
+    font-size:18px;
+}
+
+/* Weather Details */
+.weather-details{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.info-box{
+    width: 48%;;
+    background:rgba(255,255,255,.15);
+    padding:15px;
+    border-radius:16px;
+}
+
+.info-box span{
+    font-size:14px; 
+    opacity:.8;
+}
+
+/* AQI */
+.aqi-card{
+    margin-top:20px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:20px;
+    color:white;
+}
+
+/* Favorite */
+.favorite-section{
+    margin-top:20px;
+}
+
+.favorite-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+    color:white;
+}
+
+#favorites{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+}
+
+#favorites button{
+    white-space:nowrap;
+}
+
+/* Forecast */
+.section-title{
+    margin:20px 0 12px;
+    color:white;
+}
+
+.forecast-container{
+    display:flex;
+    overflow-x:auto;
+    gap: 12px;
+}
+
+.forecast-card{
+    min-width:110px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:18px;
+    text-align:center;
+    color:white;
+}
+
+.forecast-card img{
+    width:70px;
+}
+
+/* Weather Map */
+.map-section{
+    margin-top:20px;
+}
+
+iframe{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    height:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:white;
+    border-radius:20px;
+}
+
+/* Mobile */
+@media(max-width:500px){
+
+    .weather-card h1{
+        font-size:55px;
+    }
+
+    button{
+        padding:12px;
+    }
+
+    .search-box input{
+        font-size:14px;
+    }
+}
